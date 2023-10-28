@@ -15,9 +15,11 @@ These three variables are all strings.
 * Set "modinitials" to the initials of your mod (e.g. "MCIM")
 
 Example using Fiend Folio:
-    local root = "ffscripts.customhealthapi."
-    local modname = "Custom Health API (Fiend Folio)"
-    local modinitials = "FF"
+```lua
+local root = "ffscripts.customhealthapi."   
+local modname = "Custom Health API (Fiend Folio)"   
+local modinitials = "FF"
+```
 
 **4. Add the following line to your mod's main.lua file, replacing [INSERT_CHAPI_SCRIPTS_DIRECTORY_HERE] with the path of the folder you extracted the "customhealthapi" folder to earlier, to load CHAPI features:**
 
